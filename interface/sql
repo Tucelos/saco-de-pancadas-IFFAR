@@ -1,0 +1,55 @@
+/* Consulta e atualização de maior aceleração para cada atleta*/
+UPDATE golpe
+SET golpe.acel_max=(
+SELECT MAX(aceleracao) FROM golpe WHERE id_atleta =2)
+WHERE id_atleta = 2;
+
+
+/* gatilhos:*/
+CREATE TRIGGER `calcula_forca` BEFORE INSERT ON `golpe`
+ FOR EACH ROW BEGIN
+    SET NEW.forca = 30 * (SQRT(POW(NEW.acel_x, 2) + POW(NEW.acel_y, 2) + POW(NEW.acel_z, 2)));
+END
+
+
+CREATE TRIGGER `calcula_aceleracao` BEFORE INSERT ON `golpe`
+ FOR EACH ROW BEGIN
+    SET NEW.aceleracao = SQRT(POW(NEW.acel_x, 2) + POW(NEW.acel_y, 2) + POW(NEW.acel_z, 2));
+END
+
+CREATE TRIGGER `atualizaAceleracaoMaxima` BEFORE INSERT ON `golpe`
+ FOR EACH ROW BEGIN
+    DECLARE maxAceleracao FLOAT;
+    SET maxAceleracao = (SELECT MAX(aceleracao) FROM golpe);
+    UPDATE golpe SET aceleracaoMaxima = maxAceleracao WHERE id_atleta = NEW.id_atleta;
+END
+
+
+/*parte do trigger de atualização da tabela acel_max*/
+    UPDATE golpe
+    SET acel_max = (SELECT MAX(aceleracao) FROM golpe WHERE id_atleta = NEW.id_atleta)
+    WHERE id_atleta = NEW.id_atleta;
+
+/* Inserção de valores na tabela golpe, só muda os valores de aceleração*/
+INSERT INTO `golpe` (`id_golpe`, `id_atleta`, `acel_x`, `acel_y`, `acel_z`, `aceleracao`, `forca`, `velocidade`, `tempo`, `dia`, `hora`, `acel_max`, `velo_max`, `forca_max`) VALUES (NULL, '3', '84', '5.4', '2.44', '0', '0', NULL, NULL, CURRENT_DATE(), CURRENT_TIME(), NULL, NULL, NULL); 
+
+
+
+BEGIN
+   DECLARE maxAcel FLOAT;
+    -- Encontra a aceleração máxima para o mesmo id_atleta
+    SELECT MAX(aceleracao) INTO maxAcel FROM golpe WHERE id_atleta = NEW.id_atleta;
+
+    -- Atualiza a coluna acel_max com o valor máximo encontrado
+    UPDATE golpe SET acel_max = maxAcel WHERE id_atleta = NEW.id_atleta; SET new.acel_max = (SELECT MAX(aceleracao) FROM golpe WHERE id_atleta = NEW.id_atleta)
+    WHERE id_atleta = NEW.id_atleta;
+END
+
+
+     
+    INSERT INTO `golpe` (`id_golpe`, `id_atleta`, `acel_x`, `acel_y`, `acel_z`, `aceleracao`, `forca`, `velocidade`, `tempo`, `dia`, `hora`, `acel_max`, `velo_max`, `forca_max`) VALUES (NULL, '10', '0.0', '0.0', '0.0', '99.0', '990.0', '99.2', '200', CURRENT_DATE(), CURRENT_TIME(), NULL, NULL, NULL); 
+    INSERT INTO `golpe` (`id_golpe`, `id_atleta`, `acel_x`, `acel_y`, `acel_z`, `aceleracao`, `forca`, `velocidade`, `tempo`, `dia`, `hora`, `acel_max`, `velo_max`, `forca_max`) VALUES (NULL, '2', '46.8', '14.5', '1.4', '0', '0', NULL, NULL, CURRENT_DATE(), CURRENT_TIME(), NULL, NULL, NULL); 
+    INSERT INTO `golpe` (`id_golpe`, `id_atleta`, `acel_x`, `acel_y`, `acel_z`, `aceleracao`, `forca`, `velocidade`, `tempo`, `dia`, `hora`, `acel_max`, `velo_max`, `forca_max`) VALUES (NULL, '2', '98.6', '6.4', '2.24', '0', '0', NULL, NULL, CURRENT_DATE(), CURRENT_TIME(), NULL, NULL, NULL); 
+    INSERT INTO `golpe` (`id_golpe`, `id_atleta`, `acel_x`, `acel_y`, `acel_z`, `aceleracao`, `forca`, `velocidade`, `tempo`, `dia`, `hora`, `acel_max`, `velo_max`, `forca_max`) VALUES (NULL, '3', '104.99', '7.84', '2.1', '0', '0', NULL, NULL, CURRENT_DATE(), CURRENT_TIME(), NULL, NULL, NULL); 
+    INSERT INTO `golpe` (`id_golpe`, `id_atleta`, `acel_x`, `acel_y`, `acel_z`, `aceleracao`, `forca`, `velocidade`, `tempo`, `dia`, `hora`, `acel_max`, `velo_max`, `forca_max`) VALUES (NULL, '3', '48.7', '12.6', '2.3', '0', '0', NULL, NULL, CURRENT_DATE(), CURRENT_TIME(), NULL, NULL, NULL); 
+    INSERT INTO `golpe` (`id_golpe`, `id_atleta`, `acel_x`, `acel_y`, `acel_z`, `aceleracao`, `forca`, `velocidade`, `tempo`, `dia`, `hora`, `acel_max`, `velo_max`, `forca_max`) VALUES (NULL, '2', '56.9', '18.2', '2.3', '0', '0', NULL, NULL, CURRENT_DATE(), CURRENT_TIME(), NULL, NULL, NULL); 

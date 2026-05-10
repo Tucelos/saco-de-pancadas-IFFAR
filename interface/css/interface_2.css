@@ -1,0 +1,78 @@
+/* Estilos gerais*/
+* { 
+    font-family: 'Play', sans-serif;
+    font-size: 18pt;
+    background-color: #002b75;
+    color: azure;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Play',;
+    src: url('../fonts/Play-Regular.ttf');
+}
+.dadosAtleta div{
+    margin: 10px;
+    background-color: #6812aa;
+}
+.dadosAtleta ul, li{
+    background-color: #6812aa;
+    padding: 0px 20px;
+}
+ header{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #00fbff;
+    background-color: #6812aa;
+    color: azure;
+    position: static;
+    width: 100%;
+    margin-bottom: 10px;
+}
+#opcoes{
+    background-color: #6812aa;
+    border: black;
+    border-style: solid;
+    border-width: 2px;
+    position: fixed;
+    top: 10px;
+    right: 30px;
+    
+}
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.containerDados h2{
+    padding: 10px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #00fbff;
+    background-color: #6812aa;
+    margin: 0;
+    padding-top: 10px;
+}
+.containerGrafico h2{
+    border-style: solid;
+    padding: 10px;
+    border-width: 2spx;
+    border-color: #00fbff;
+    background-color: #6812aa;
+    margin: 0;
+}
+
+
+
+.color1 {color: #002b75;}
+.color2 {color: #6812aa;}
+.color3 {color: #00c3ff;}
+.color4 {color: #00fbff;}
+.color5 {color: #84ffeb;}

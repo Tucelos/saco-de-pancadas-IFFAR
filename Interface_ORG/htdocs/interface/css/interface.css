@@ -1,0 +1,139 @@
+
+/*Container geral das classes dados e usuário*/
+.container{
+    align-items: center;
+    background-color: rgb(40, 39, 39);
+    font-family: 'Play', sans-serif;
+    padding-top: 10px;
+    margin: 0px;
+    font-size: 22pt;
+    display: flex;
+    flex-direction: column; 
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+.container span{
+    background-color: rgb(40, 39, 39);
+    font-family: 'Play', sans-serif;
+    padding-top: 10px;
+    margin: 0px;
+    font-size: 22pt;
+    display: flex;
+    flex-direction: row; 
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+#sair{
+    position: fixed;
+    top: 0px;
+    right: 30px;
+}
+
+/* Container do usuário*/
+.container_usuario {
+    background-color: #43ffff; 
+    padding: 20px;
+    margin: 30px;
+    font-family: 'Play', sans-serif;
+    margin: 0px;
+    font-size: 18pt;
+}
+.container_usuario button {
+    background-color: #00bbff;
+    font-family: 'Play', sans-serif;
+    font-size: 20pt;
+    border-radius: 10pt;
+    margin: 10px 0px 0px 0px;
+    padding: 10px 50px;
+}
+.container_usuario img {
+    border-radius: 50%;
+    margin: 5px;
+}
+
+/* Container de dados*/
+.container_dados {    
+    background-color: rgb(40, 39, 39);
+    border-radius: 10pt;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+.container_dados span{
+    background-color: #43ffff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.container_dados table{
+    background-color: #43ffff;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 20pt;
+    
+}
+.container_dados h2{
+    background-color: #43ffff;
+    padding-left: 20px;
+}
+
+
+/* Container de gráficos*/
+.container_graficos{    
+    margin-top: 20px;
+    background-color: rgb(40, 39, 39);
+    border-radius: 10pt;  
+    width: 100%;
+    display: flex;
+    flex-direction: row; 
+    flex-wrap: wrap;
+    justify-content: space-around;  
+
+}
+.container_graficos div{    
+    margin-top: 20px;
+    padding: 30px;
+    background-color: #efeff0;
+    border-radius: 10pt; 
+}
+/* barra de navegação*/
+.navegacao table{
+    display: flex;
+    flex-direction: row; 
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+/* Estilos gerais*/
+
+* { 
+    font-family: 'Play', sans-serif;
+    font-size: 20pt;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Play',;
+    src: url('../fonts/Play-Regular.ttf');
+}
+
+.color1 {color: #002d4d;}
+.color2 {color: #535190;}
+.color3 {color: #00bbff;}
+.color4 {color: #00faff;}
+.color5 {color: #43ffff;}
+
+/*cores dos gráficos*/
+.color5 {color: #ed0909;}
+.color5 {color: #2121f5;}
+.color5 {color: #24dd3a;}

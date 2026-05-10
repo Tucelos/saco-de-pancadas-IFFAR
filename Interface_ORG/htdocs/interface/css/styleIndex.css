@@ -1,0 +1,61 @@
+body {
+    background-color: aqua;
+    font-family: 'Play', sans-serif;
+    font-size: 22pt;
+    border-radius: 10pt;
+    flex-direction: column;    
+    display: flex;
+    justify-content: space-between;
+    margin: 2px;
+    padding: 10px;
+}
+
+.container_login{    
+    background-color: cornsilk;
+    border-radius: 10pt;
+    padding: 20px 10px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0px;    
+}
+h2{
+    text-align: center;
+}
+.container_login form{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.container_login label{
+    padding: 10px;
+}
+.container_login input{
+    font-family: 'Play', sans-serif;
+    font-size: 18pt;
+    border-radius: 8px;
+    padding: 5px;
+    min-width: none;
+    max-width: 250px;
+}
+.container_login a{
+    font-size: 16pt;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+#submit{
+    background-color: greenyellow;
+    font-family: 'Play', sans-serif;
+    font-size: 20pt;
+    border-radius: 8px;
+    margin: 30px 0px 0px 0px;
+    padding: 10px;
+    min-width: none;
+    max-width: 120px;
+}
+
+@font-face {
+    font-family: 'Play','arial';
+    src: url('../fonts/Play-Regular.ttf');
+}

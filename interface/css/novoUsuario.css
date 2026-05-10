@@ -1,0 +1,62 @@
+body{
+    background-color: #43ffff;
+    font-family: 'Play', sans-serif;
+    font-size: 20pt;
+}
+/*#salvar{
+    background-color: aqua;
+    font-family: 'Play', sans-serif;
+    font-size: 20pt;
+    border-radius: 10pt;
+    margin: 30px 0px 0px 0px;
+    padding: 10px 50px;
+}*/
+#salvar{
+    background-color: greenyellow;
+    font-family: 'Play', sans-serif;
+    font-size: 16pt;
+    border-color: black;
+    border-radius: 8px;
+    margin: 10px 0px 0px 0px;
+    padding: 10px;
+    min-width: none;
+    max-width: 120px;
+}
+td {
+    text-align: left;
+    padding: 10px 0px;
+}
+.cabecalho h2{
+    background-color: cornsilk;
+    text-align: center;
+    border-radius: 10pt;
+    padding: 10px;
+
+}
+.container_dados{    
+    background-color: cornsilk;
+    border-radius: 10pt;
+    padding: 10px;
+    min-width: 50%;
+    max-width: 80%;
+}
+.inputRadio {
+    width: 20px;
+    height: 20px;
+    
+}
+@font-face {
+    font-family: 'Play','arial';
+    src: url('../fonts/Play-Regular.ttf');
+}
+
+#opAmarelo{background-color: yellow;}
+#opCinza{background-color: grey;color: white;} 
+#oplaranja{background-color: orange}
+#opVerde{background-color: green;color: white;} 
+#opVerdeEscuro{background-color: darkgreen;color: white;}
+#opAzul{background-color: blue;color: white;}
+#opAzulEscuro{background-color: darkblue; color: white;}
+#opVermelho{background-color: red;color: white;}
+#opVermelhoEscuro{background-color: darkred;color: white;}
+#opPreto{background-color: black;color: white;}
